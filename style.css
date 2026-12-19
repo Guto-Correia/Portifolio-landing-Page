@@ -18,8 +18,12 @@ body {
 
 .container {
     max-width: var(--container-width);
+    width: 100%;
     margin: 0 auto;
-    padding: 50px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 0px;
 }
 
 h1 {
@@ -46,17 +50,35 @@ a {
 }
 
 /* --------------------------- HERO HEADER ---------------------------------- */
+div.hero{
+    min-height:705px;
+    position:relative;
+}
+div.hero::before{
+    content:"";
+    position:absolute;
+    z-index:-1;
+    display:block;
+    height: 88%;
+    width:50%;
+    background-color:var(--blue-principal);
+}
 header.container {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 15px 30px;
+    max-width: 320px;
+    background-color: var(--white);
+    width: 100%;
+    padding: 0 0;
 }
 
 header nav {
+    width: 100%;
+    max-width: 100%;
     display: flex;
     align-items: center;
-    gap: 20px;
+    justify-content: space-between;
 }
 
 header .logo {
@@ -84,21 +106,62 @@ header button {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
+    padding-top: 20px;
+    gap: 8px;
+    min-height: 425px;
+    height: 100%;
+    max-width: 282px;
+    width: 100%;
+    background: linear-gradient(45deg, #ffffff7a 0%, #0047ff14 100%);
+    border-top-left-radius: 25%;
+    border-bottom-right-radius: 25%;
+    border: 1.2px solid #ffffff8b;
 }
 
 .container .boxPerfilTexto {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 25px;
+    gap: 15px;
 }
 
 .boxPerfilTexto h1 span {
     color: var(--blue-of-destaque);
 }
-.boxPerfilTexto p{
+
+.boxPerfilTexto p {
     color: var(--text-collor);
     line-height: 1.5;
     font-size: 0.7rem;
+}
+
+.boxPerfilTexto div a {
+    font-size: 0.56rem;
+    padding: 13px 20px;
+    border-radius: 13px;
+    color: var(--blue-of-destaque);
+}
+
+.boxPerfilTexto div span {
+    padding-left: 10px;
+    color: var(--white);
+}
+
+.boxPerfilTexto div .linkSeeProjects {
+    background-color: var(--blue-of-destaque);
+    color: var(--white);
+}
+/* --------------------------- HERO x and bolinha ---------------------------------- */
+.container .x{
+    position:relative;
+    top: 10%;
+    left: 90%;
+}
+.container .x::after,.container .x::before{
+    content:"";
+    position:absolute;
+    display:block;
+    height:50px;
+    width:50px;
+    background-color:var(--blue-principal);
 }
