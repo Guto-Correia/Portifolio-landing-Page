@@ -46,7 +46,7 @@ a {
     --text-collor: #393939;
     --blue-principal: #A6BCFA;
     --blue-of-destaque: #2350D6;
-    --container-width: 360px;
+    --container-width: 320px;
 }
 
 /* --------------------------- HERO HEADER ---------------------------------- */
@@ -66,12 +66,8 @@ div.hero::before {
 }
 
 header.container {
-    display: flex;
     justify-content: space-between;
-    align-items: center;
-    max-width: 320px;
     background-color: var(--white);
-    width: 100%;
     padding: 0 0;
 }
 
@@ -159,19 +155,33 @@ header button {
 }
 
 /* --------------------------- HERO x and bolinha ---------------------------------- */
-.container .x {
-
-}
-
 .container .x::after,
 .container .x::before {
     position: absolute;
+    top: 5%;
+    right: 8%;
+    z-index: -1;
     content: "";
     height: 60px;
     width: 15px;
     background-color: var(--blue-principal);
 }
 
-.container .x::after{
-    transform: translateY(30px);
+.container .x::after {
+    transform: rotate(45deg);
+}
+
+.container .x::before {
+    transform: rotate(135deg);
+}
+
+.container .bolinha {
+    z-index: -1;
+    position: absolute;
+    top: 92%;
+    left: 70%;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    border: 12px solid var(--blue-principal);
 }
