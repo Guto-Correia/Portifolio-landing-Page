@@ -50,19 +50,21 @@ a {
 }
 
 /* --------------------------- HERO HEADER ---------------------------------- */
-div.hero{
-    min-height:705px;
-    position:relative;
+div.hero {
+    min-height: 705px;
+    position: relative;
 }
-div.hero::before{
-    content:"";
-    position:absolute;
-    z-index:-1;
-    display:block;
+
+div.hero::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    display: block;
     height: 88%;
-    width:50%;
-    background-color:var(--blue-principal);
+    width: 50%;
+    background-color: var(--blue-principal);
 }
+
 header.container {
     display: flex;
     justify-content: space-between;
@@ -102,6 +104,10 @@ header button {
 }
 
 /* --------------------------- HERO MAIN ---------------------------------- */
+.hero section.container {
+    position: relative;
+}
+
 .container .boxPerfil {
     display: flex;
     flex-direction: column;
@@ -151,17 +157,21 @@ header button {
     background-color: var(--blue-of-destaque);
     color: var(--white);
 }
+
 /* --------------------------- HERO x and bolinha ---------------------------------- */
-.container .x{
-    position:relative;
-    top: 10%;
-    left: 90%;
+.container .x {
+
 }
-.container .x::after,.container .x::before{
-    content:"";
-    position:absolute;
-    display:block;
-    height:50px;
-    width:50px;
-    background-color:var(--blue-principal);
+
+.container .x::after,
+.container .x::before {
+    position: absolute;
+    content: "";
+    height: 60px;
+    width: 15px;
+    background-color: var(--blue-principal);
+}
+
+.container .x::after{
+    transform: translateY(30px);
 }
