@@ -235,3 +235,8 @@ header button {
     font-size: 1rem;
     color: var(--white);
 }
+
+/* ------------------------ SECTION PROJECTS ------------------------------------- */
+section.projects{
+    flex-direction: column;
+}
