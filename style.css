@@ -237,6 +237,31 @@ header button {
 }
 
 /* ------------------------ SECTION PROJECTS ------------------------------------- */
-section.projects{
+section.projects {
     flex-direction: column;
+    padding: 0px 0px 50px 0px;
+}
+
+.projects h2 {
+    font-size: 1.2rem;
+}
+.projects span{
+    display: block;
+    border-radius: 50%;
+    background: linear-gradient(175deg, #A6BCFA, #2157F2);
+    width: 10px;
+    height: 10px;
+    margin-top: 5px;
+}
+.projects .paiFilters{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin-block: 20px 40px;
+    gap: 10px 15px;
+}
+.projects .btnFilter {
+    background-color: var(--white);
+    border: 1px solid var(--blue-principal);
+    border-radius: 14px;
+    padding: 6px 20px;
 }
