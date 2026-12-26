@@ -265,3 +265,15 @@ section.projects {
     border-radius: 14px;
     padding: 6px 20px;
 }
+.projects button.active{
+    background-color: var(--blue-of-destaque);
+    color: var(--white);
+}
+
+.paiProjects img{
+    max-width: 165px;
+    width: 100%;
+    height: auto;
+/*img 165 145*/
+}
+
